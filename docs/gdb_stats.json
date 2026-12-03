@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T00:34:25Z",
+  "generated_at": "2026-12-03T17:46:26Z",
   "snapshot_date": "2026-12-03",
   "catalog_count": 34,
-  "total_entries": 36504,
-  "unique_games": 28837,
+  "total_entries": 36502,
+  "unique_games": 28836,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -74,7 +74,7 @@
     {
       "tag": "gdb:ccported",
       "label": "CCPorted",
-      "count": 22,
+      "count": 20,
       "empty": false
     },
     {
@@ -3408,7 +3408,7 @@
         "gdb:lucide": 874,
         "gdb:sdxp": 0,
         "gdb:duckmath": 498,
-        "gdb:ccported": 22,
+        "gdb:ccported": 20,
         "gdb:selenite": 266,
         "gdb:radon": 302,
         "gdb:truffled": 0,
@@ -3432,8 +3432,8 @@
         "gdb:fyinx": 0,
         "gdb:nexora": 401
       },
-      "total_entries": 36504,
-      "unique_games": 28837
+      "total_entries": 36502,
+      "unique_games": 28836
     }
   ],
   "latest_changes": {
@@ -3614,9 +3614,12 @@
       "gdb:ccported": {
         "label": "CCPorted",
         "added": [],
-        "removed": [],
+        "removed": [
+          "Bloons Tower Defense 1",
+          "Burrito Bison"
+        ],
         "added_count": 0,
-        "removed_count": 0,
+        "removed_count": 2,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -4167,9 +4170,20 @@
           "label": "Lucide"
         }
       ],
-      "removed": [],
+      "removed": [
+        {
+          "name": "Bloons Tower Defense 1",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        },
+        {
+          "name": "Burrito Bison",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        }
+      ],
       "added_count": 69,
-      "removed_count": 0,
+      "removed_count": 2,
       "added_truncated": 0,
       "removed_truncated": 0
     }
@@ -4181,10 +4195,11 @@
       "catalogs_touched": [
         "gdb:gn-math",
         "gdb:lucide",
-        "gdb:luminsdk"
+        "gdb:luminsdk",
+        "gdb:ccported"
       ],
       "added": 69,
-      "removed": 0,
+      "removed": 2,
       "by_catalog": [
         {
           "tag": "gdb:gn-math",
@@ -4203,6 +4218,12 @@
           "label": "Lumin SDK",
           "added": 23,
           "removed": 0
+        },
+        {
+          "tag": "gdb:ccported",
+          "label": "CCPorted",
+          "added": 0,
+          "removed": 2
         }
       ]
     },
