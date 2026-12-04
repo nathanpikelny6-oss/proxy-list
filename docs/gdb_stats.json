@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T09:35:19Z",
+  "generated_at": "2026-12-04T20:15:23Z",
   "snapshot_date": "2026-12-04",
   "catalog_count": 34,
-  "total_entries": 36504,
-  "unique_games": 28837,
+  "total_entries": 36501,
+  "unique_games": 28834,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -74,7 +74,7 @@
     {
       "tag": "gdb:ccported",
       "label": "CCPorted",
-      "count": 22,
+      "count": 19,
       "empty": false
     },
     {
@@ -3449,7 +3449,7 @@
         "gdb:lucide": 874,
         "gdb:sdxp": 0,
         "gdb:duckmath": 498,
-        "gdb:ccported": 22,
+        "gdb:ccported": 19,
         "gdb:selenite": 266,
         "gdb:radon": 302,
         "gdb:truffled": 0,
@@ -3473,8 +3473,8 @@
         "gdb:fyinx": 0,
         "gdb:nexora": 401
       },
-      "total_entries": 36504,
-      "unique_games": 28837
+      "total_entries": 36501,
+      "unique_games": 28834
     }
   ],
   "latest_changes": {
@@ -3586,9 +3586,13 @@
           "Bloons Tower Defense 1",
           "Burrito Bison"
         ],
-        "removed": [],
+        "removed": [
+          "Dance of Fire and Ice",
+          "Mainland Wars",
+          "Minecraft 1.12 (WASM)"
+        ],
         "added_count": 2,
-        "removed_count": 0,
+        "removed_count": 3,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -3804,9 +3808,25 @@
           "label": "CCPorted"
         }
       ],
-      "removed": [],
+      "removed": [
+        {
+          "name": "Dance of Fire and Ice",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        },
+        {
+          "name": "Mainland Wars",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        },
+        {
+          "name": "Minecraft 1.12 (WASM)",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        }
+      ],
       "added_count": 2,
-      "removed_count": 0,
+      "removed_count": 3,
       "added_truncated": 0,
       "removed_truncated": 0
     }
@@ -3819,13 +3839,13 @@
         "gdb:ccported"
       ],
       "added": 2,
-      "removed": 0,
+      "removed": 3,
       "by_catalog": [
         {
           "tag": "gdb:ccported",
           "label": "CCPorted",
           "added": 2,
-          "removed": 0
+          "removed": 3
         }
       ]
     },
